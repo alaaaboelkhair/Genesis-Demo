@@ -1,0 +1,3 @@
+# Optional UI and optimizer. The command-line example runs with Python alone.
+streamlit>=1.52,<2
+highspy>=1.12,<2

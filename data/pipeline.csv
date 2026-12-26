@@ -1,0 +1,8 @@
+id,org_id,fund_id,stage,owner,health
+s1,c1,f1,Discovery,Maya Flint,Fresh
+s2,c2,f1,Prospecting,,Cold
+s3,c3,f2,Initial call,Lou Winters,Warm
+s4,c4,f1,Prospecting,Avery Vale,Warm
+s5,c5,f1,Discovery,,Cold
+s6,c3,f1,Closed,Lou Winters,Warm
+s7,c1,f2,Prospecting,Maya Flint,Cold

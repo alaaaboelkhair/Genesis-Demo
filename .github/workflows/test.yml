@@ -1,0 +1,23 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run dependency-free demo
+        run: |
+          python -m genesis_demo
+          python -m unittest discover -s tests -v
+      - name: Verify optimizer against exhaustive search
+        run: |
+          python -m pip install "highspy>=1.12,<2"
+          python -m unittest discover -s tests -v

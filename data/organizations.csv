@@ -1,0 +1,16 @@
+id,name,source,country,kind
+c1,Larkhaven Retirement Trust,crm,US,investor
+c2,Brindle Bay Teachers Pension,crm,US,investor
+c3,Elmquay Endowment,crm,CA,investor
+c4,Bellmere Transit Fund,crm,US,investor
+c5,Seaglass Valley Foundation,crm,CA,investor
+r1,Larkhavn Retirement Trust,research,,investor
+r2,Brindle Bay Teachers Pension Fund,research,US,investor
+r3,Elmquay Endowment Inc,research,CA,investor
+r4,Brindle Bay Police Pension,research,US,investor
+r5,Cloudpier Endowment,research,CA,investor
+r6,Seaglass Valley Foundation,research,CA,investor
+m1,Larkhaven Retirement Trust Inc,mandates,US,investor
+m2,Bellmere Transit Fund,mandates,US,investor
+m3,Hearthgrove Foundation,mandates,US,investor
+m4,Cloudpeak Arts Trust,mandates,CA,investor

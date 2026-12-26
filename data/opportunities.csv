@@ -1,0 +1,6 @@
+id,org_id,fund_id,title,status,deadline,fit
+o1,m1,f1,Transmission infrastructure search,open,2026-09-30,0.78
+o2,m2,f1,Energy infrastructure search,open,2026-05-28,0.85
+o3,m3,f2,Water resilience manager search,open,2026-11-12,0.81
+o4,m4,f1,Diversified real assets search,open,2026-12-01,0.23
+o5,m1,f2,Water infrastructure search,closed,2026-08-14,0.79

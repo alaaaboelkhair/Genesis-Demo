@@ -1,0 +1,10 @@
+id,org_id,fund_id,date,theme,summary,consultant
+d1,r1,f1,2026-05-09,Grid storage,The adviser examined storage costs for a regional grid upgrade.,Juniper Advisory
+d2,r2,f1,2026-03-20,Transmission,The research team reviewed the economics of new transmission lines.,Juniper Advisory
+d3,r3,f2,2026-04-08,Water reuse,The board requested a study of municipal water reuse projects.,Reedhouse Partners
+d4,r4,f1,2026-01-15,Grid storage,The adviser compared battery storage with grid reinforcement.,Rillpoint Advisory
+d5,r5,f1,2026-03-02,Grid resilience,The committee discussed storm protection for regional substations.,Juniper Advisory
+d6,r6,f1,2026-04-22,Grid upgrades,The adviser reviewed upgrades to regional electricity networks.,Juniper Advisory
+d7,r2,f2,2023-01-04,Water reuse,A historical note describes a water reuse pilot.,Juniper Advisory
+d8,r6,f2,2026-04-18,Flood control,The adviser outlined early options for flood barriers.,Reedhouse Partners
+d9,r3,f1,2026-01-03,Grid storage,The committee reviewed long duration storage.,Reedhouse Partners
