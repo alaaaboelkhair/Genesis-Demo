@@ -4,8 +4,8 @@ from html import escape
 
 import streamlit as st
 
-from genesis_demo.optimizer import solve
-from genesis_demo.research import AS_OF, POINTS, load, shortlist
+from pe_demo.optimizer import solve
+from pe_demo.research import AS_OF, POINTS, load, shortlist
 
 
 def evidence_text(family, row):
@@ -106,7 +106,7 @@ def show_plan():
         st.info("No routes available under these constraints.")
 
 
-st.set_page_config(page_title="Genesis Demo · Investor research", layout="wide")
+st.set_page_config(page_title="PE Demo · Investor research", layout="wide")
 st.html("""<style>
 .block-container {padding-top: 2.7rem; max-width: 1450px;}
 [data-testid="stHeader"] {background: transparent;}
@@ -127,7 +127,7 @@ st.html("""<style>
 h1, h3 {letter-spacing:-.035em;}
 [data-testid="stMetricValue"] {font-weight:650;}
 .brand {color:#245dc5; font-weight:750; font-size:13px; letter-spacing:.13em;}
-</style><div class="brand">GENESIS &nbsp; / &nbsp; FICTIONAL PORTFOLIO</div>""")
+</style><div class="brand">PE DEMO &nbsp; / &nbsp; FICTIONAL PORTFOLIO</div>""")
 st.title("Investor research")
 history = st.session_state.setdefault("history", [])
 data = load(decisions=dict(history))

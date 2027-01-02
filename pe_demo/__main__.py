@@ -1,4 +1,4 @@
-"""Run from a checkout with python -m genesis_demo."""
+"""Run from a checkout with python -m pe_demo."""
 
 import argparse
 from datetime import date

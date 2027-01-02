@@ -15,7 +15,7 @@ jobs:
           python-version: '3.13'
       - name: Run dependency-free demo
         run: |
-          python -m genesis_demo
+          python -m pe_demo
           python -m unittest discover -s tests -v
       - name: Verify optimizer against exhaustive search
         run: |

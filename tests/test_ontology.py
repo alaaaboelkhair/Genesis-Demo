@@ -4,7 +4,7 @@ from datetime import date
 from importlib.util import find_spec
 from unittest import TestCase, skipUnless
 
-from genesis_demo.ontology import evaluate
+from pe_demo.ontology import evaluate
 
 
 def sample():

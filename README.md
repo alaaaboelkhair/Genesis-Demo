@@ -1,10 +1,12 @@
-# Genesis Demo
+# PE Demo
 
-**Investor research with explainable entity matching, graph traversal and constrained optimization.**
+**Private-equity investor research with explainable entity matching, graph traversal and constrained optimization.**
+
+An independent demo with fictional institutions, people and records. No client identity or confidential client data is included.
 
 A single institution can appear under different names in a relationship database, a research note and an open investment mandate. I built this demo to answer two questions. Which institutions are worth investigating, and how could a team reach them?
 
-[Try it locally](#run-it-locally) · [Explore the PyRel model](genesis_demo/ontology.py) · [Inspect the optimizer](genesis_demo/optimizer.py) · [Read the tests](tests)
+[Try it locally](#run-it-locally) · [Explore the PyRel model](pe_demo/ontology.py) · [Inspect the optimizer](pe_demo/optimizer.py) · [Read the tests](tests)
 
 ![Investor shortlist with an evidence breakdown, proposed identity links and introduction paths](docs/preview.png)
 
@@ -26,10 +28,10 @@ At 90, the research record remains visible on its own. The original contact and 
 The command-line demo uses the Python standard library. Python 3.13 is recommended.
 
 ```bash
-git clone https://github.com/alaaaboelkhair/Genesis-Demo.git
-cd Genesis-Demo
-python3 -m genesis_demo
-python3 -m genesis_demo --minimum 90
+git clone https://github.com/alaaaboelkhair/PE-Demo.git
+cd PE-Demo
+python3 -m pe_demo
+python3 -m pe_demo --minimum 90
 ```
 
 For the interactive Streamlit app and HiGHS solver, run the following in a virtual environment.
@@ -45,10 +47,10 @@ In **Match review**, compare the teachers’ and police pension records from the
 
 | Component | Design decision |
 |---|---|
-| [Entity resolution](genesis_demo/matching.py) | Compare normalized names and countries, penalize conflicting beneficiary groups and leave ties unresolved. Preserve each source ID. |
-| [Evidence model](genesis_demo/ontology.py) | Six PyRel concepts represent organizations, people, funds, opportunities, documents and pipeline entries. Allow evidence to cross one eligible identity link. |
-| [Research and reach](genesis_demo/research.py) | Screen by fund and date. Use breadth-first search to trace contacts, recorded introducers and consultant associations back to source rows. |
-| [Outreach optimizer](genesis_demo/optimizer.py) | Choose up to one route per investor. Maximize total priority, then minimize hops, subject to capacity and relationship constraints. |
+| [Entity resolution](pe_demo/matching.py) | Compare normalized names and countries, penalize conflicting beneficiary groups and leave ties unresolved. Preserve each source ID. |
+| [Evidence model](pe_demo/ontology.py) | Six PyRel concepts represent organizations, people, funds, opportunities, documents and pipeline entries. Allow evidence to cross one eligible identity link. |
+| [Research and reach](pe_demo/research.py) | Screen by fund and date. Use breadth-first search to trace contacts, recorded introducers and consultant associations back to source rows. |
+| [Outreach optimizer](pe_demo/optimizer.py) | Choose up to one route per investor. Maximize total priority, then minimize hops, subject to capacity and relationship constraints. |
 | [Interface](app.py) | Let a reviewer inspect the evidence, change a decision and see its effect on the shortlist and plan. |
 
 ### Scoring and limits
@@ -63,7 +65,7 @@ The default app uses Python. To evaluate the same evidence rules in a six-concep
 
 ```bash
 python3 -m pip install "relationalai==2.4.0"
-python3 -m genesis_demo --engine pyrel
+python3 -m pe_demo --engine pyrel
 python3 -m unittest discover -s tests -v
 ```
 

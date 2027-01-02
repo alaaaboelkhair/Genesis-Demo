@@ -2,9 +2,9 @@ from datetime import date
 from importlib.util import find_spec
 from unittest import TestCase, skipUnless
 
-from genesis_demo.matching import resolve
-from genesis_demo.optimizer import solve
-from genesis_demo.research import AS_OF, evidence, load, shortlist, shortest_path
+from pe_demo.matching import resolve
+from pe_demo.optimizer import solve
+from pe_demo.research import AS_OF, evidence, load, shortlist, shortest_path
 
 
 class ResearchTests(TestCase):

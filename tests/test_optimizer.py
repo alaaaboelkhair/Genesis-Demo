@@ -3,7 +3,7 @@
 from importlib.util import find_spec
 from unittest import TestCase, skipUnless
 
-from genesis_demo.optimizer import _enumerate, _highs, solve
+from pe_demo.optimizer import _enumerate, _highs, solve
 
 
 def option(investor, consultant, score, hops=1, warm=False):
